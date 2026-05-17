@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+python-dotenv
+schedule
+ta
+pytest
+fastapi
+uvicorn
+jinja2
+websockets
